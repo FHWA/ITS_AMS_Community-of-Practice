@@ -4,6 +4,7 @@ https://trafficcube.org
 https://github.com/dkhale/TrafficCube
 
 Development History:
+• Dec 2026: Real-time AI-assisted traffic forecasting using live data feeds, with animation of rolling forecast horizons.
 • Nov 2026: Train, pilot, and validate transparent AI traffic prediction models to study or deploy. Natural language summaries of traffic data.
 • Oct 2026: Multi-day analysis statistics and visualizations. TAT Volume 3 calibration and alternatives analysis. Demo data upgrades.
 • Sep 2026: TAT Volume 3 cluster analysis. Congestion episode screening. Optional customization of X, Y, and Z axis definitions.
